@@ -1,4 +1,4 @@
-![](https://github.com/NadenkaTropanova/Student-Counter/blob/Задача-ЕГЭ13754-Логирование/1.png)
+![](https://github.com/IrinaProkofeva777/PM02/blob/ИС-разработка-ПО/последовательности.png)
 
 ![](https://github.com/NadenkaTropanova/Student-Counter/blob/Задача-ЕГЭ13754-Логирование/2.png)
 
